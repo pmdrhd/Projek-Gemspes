@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://dq6elocglwhnb"]
+
+[ext_resource type="Texture2D" uid="uid://cpwy534gxc8x8" path="res://asset/road_1.png" id="1_lg7w8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jebjl"]
+albedo_texture = ExtResource("1_lg7w8")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_r5wxb"]
+material = SubResource("StandardMaterial3D_jebjl")
+size = Vector2(1, 1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_r5wxb"]
+margin = 0.0
+
+[node name="MeshInstance3D" type="MeshInstance3D"]
+transform = Transform3D(7, 0, 0, 0, 1, 0, 0, 0, 8, 0, 0, -4)
+mesh = SubResource("PlaneMesh_r5wxb")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+transform = Transform3D(400, 0, 0, 0, 1, 0, 0, 0, 400, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_r5wxb")

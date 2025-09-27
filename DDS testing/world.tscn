@@ -1,0 +1,89 @@
+[gd_scene load_steps=14 format=3 uid="uid://cno840nyxxpw2"]
+
+[ext_resource type="Script" uid="uid://cbbob815bg6nb" path="res://player.gd" id="1_rjl68"]
+[ext_resource type="PackedScene" uid="uid://odgtnpypykcy" path="res://terrain_controller.tscn" id="1_wvryj"]
+[ext_resource type="Texture2D" uid="uid://cdbkymvtyos1u" path="res://asset/driverPov2.png" id="2_tlwt5"]
+[ext_resource type="Texture2D" uid="uid://b2guq23v6ymo2" path="res://asset/bir.png" id="3_aqk2v"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_om122"]
+sky_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
+ground_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
+
+[sub_resource type="Sky" id="Sky_clgfu"]
+sky_material = SubResource("ProceduralSkyMaterial_om122")
+
+[sub_resource type="Environment" id="Environment_y0213"]
+background_mode = 2
+sky = SubResource("Sky_clgfu")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ofssd"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_187ag"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_aqk2v"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_036b0"]
+transparency = 4
+blend_mode = 4
+albedo_texture = ExtResource("2_tlwt5")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_036b0"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dwbse"]
+transparency = 1
+albedo_texture = ExtResource("3_aqk2v")
+
+[node name="World" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_y0213")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, 0.75, -0.433013, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Player" type="CharacterBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.08165e-12, 0.1, 2.08165e-12)
+script = ExtResource("1_rjl68")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player"]
+shape = SubResource("CapsuleShape3D_ofssd")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Player"]
+transform = Transform3D(1, 0, 0, 0, 0.530533, 0, 0, 0, 1, 2.08165e-12, -0.2565, 2.08165e-12)
+mesh = SubResource("CapsuleMesh_187ag")
+
+[node name="Camera3D" type="Camera3D" parent="Player"]
+transform = Transform3D(1, 0, 0, 0, 0.984384, 0.176037, 0, -0.176037, 0.984384, 0, 1.03728, 0.50842)
+fov = 80.0
+far = 60.0
+
+[node name="dashboard" type="MeshInstance3D" parent="Player"]
+transform = Transform3D(0.807226, 0, 0, 0, -4.37114e-08, -0.5, 0, 1, -2.18557e-08, 0, 0.763242, 0.0454274)
+mesh = SubResource("PlaneMesh_aqk2v")
+surface_material_override/0 = SubResource("StandardMaterial3D_036b0")
+
+[node name="bir" type="MeshInstance3D" parent="Player"]
+transform = Transform3D(0.4, 0, 0, 0, -1.74846e-08, -0.4, 0, 0.4, -1.74846e-08, -0.140152, 0.691177, 0.122019)
+mesh = SubResource("PlaneMesh_036b0")
+surface_material_override/0 = SubResource("StandardMaterial3D_dwbse")
+
+[node name="CameraDebug" type="Camera3D" parent="Player"]
+transform = Transform3D(0.80696, 0.201999, -0.554988, 0, 0.939693, 0.34202, 0.590606, -0.275997, 0.758295, -6.29213, 5.0546, 6.18968)
+fov = 80.0
+far = 60.0
+
+[node name="TerrainController" parent="." instance=ExtResource("1_wvryj")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ScoreLabel" type="Label" parent="CanvasLayer"]
+offset_left = 326.0
+offset_top = 2.0
+offset_right = 703.0
+offset_bottom = 139.0
+scale = Vector2(1.01082, 0.984781)
+theme_override_font_sizes/font_size = 100
+text = "Score: 0"
