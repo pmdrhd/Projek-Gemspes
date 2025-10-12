@@ -1,0 +1,38 @@
+[gd_scene load_steps=4 format=3 uid="uid://bybltpl8gohpv"]
+
+[ext_resource type="Script" uid="uid://dxbfdhffaqs5t" path="res://main_menu.gd" id="1_06t4h"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vrkn"]
+bg_color = Color(0.437036, 0.612516, 0.826748, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fu7sn"]
+bg_color = Color(0.422795, 0.613506, 0.83909, 1)
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_06t4h")
+
+[node name="PlayButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 351.0
+offset_top = 294.0
+offset_right = 679.0
+offset_bottom = 380.0
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
+text = "START"
+
+[node name="ExitButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 357.0
+offset_top = 402.0
+offset_right = 683.0
+offset_bottom = 501.0
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_fu7sn")
+text = "EXIT"
