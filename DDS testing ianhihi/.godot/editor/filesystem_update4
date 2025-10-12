@@ -1,0 +1,11 @@
+res://main_menu.tscn
+res://world.tscn
+res://audio.gd
+res://terrain_objects/kuceng.tscn
+res://terrain_objects/kuceng.gd
+res://terrain_controller.tscn
+res://terrain_objects/truk.tscn
+res://terrain_objects/truk.gd
+res://player.gd
+res://terrain_objects/grandma.tscn
+res://terrain_objects/grandma.gd

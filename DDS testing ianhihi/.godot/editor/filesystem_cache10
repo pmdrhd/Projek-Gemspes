@@ -1,0 +1,42 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1760283945
+audio.gd::GDScript::3636333027614990956::1760283945::0::1::::<>Node3D<><>0<>0<><>::
+main_menu.gd::GDScript::7897278599561503370::1760281072::0::1::::<>Control<><>0<>0<><>::
+main_menu.tscn::PackedScene::4073719932115608799::1760283892::0::1::::<><><>0<>0<><>::uid://dkrra3t53gw3k::::res://main_menu.gd
+player.gd::GDScript::4845948187271070391::1760283739::0::1::::<>CharacterBody3D<><>0<>0<><>::
+scoring_system.gd::GDScript::3823014869210953963::1760281072::0::1::::<>CanvasLayer<><>0<>0<><>::
+terrain_controller.gd::GDScript::8433385897473831816::1760281072::0::1::::TerrainController<>Node3D<><>0<>0<><>::
+terrain_controller.tscn::PackedScene::989235883322492788::1760283893::0::1::::<><><>0<>0<><>::uid://dsfgvso7he55e::::res://terrain_controller.gd
+world.tscn::PackedScene::5716254406310314283::1760283945::0::1::::<><><>0<>0<><>::uid://cbbob815bg6nb::::res://player.gd<>uid://odgtnpypykcy::::res://terrain_controller.tscn<>uid://cdbkymvtyos1u::::res://asset/driverPov2.png<>uid://b2guq23v6ymo2::::res://asset/bir.png<>uid://br2p4x8rjym5q::::res://audio.gd<>uid://bsc345y3jimod::::res://Sound/gear shift.wav<>uid://dnq1vawbnvxag::::res://Sound/tires_squal_loop.wav
+::res://asset/::1760282523
+4laneroad.jpg::CompressedTexture2D::4962302978926804152::1760281072::1760282523::1::::<><><>0<>0<>dd176109afc4510b2ecffd411339fb83<>res://.godot/imported/4laneroad.jpg-6028bdc52d9a520d217d0c61d33e40cb.s3tc.ctex::
+bir.png::CompressedTexture2D::4295150103383647223::1760281072::1760282523::1::::<><><>0<>0<>41ab7d505c942dbd4c2468905c282451<>res://.godot/imported/bir.png-c334df980ad3bc768776f15ee0cfeec5.s3tc.ctex::
+driverPov2.png::CompressedTexture2D::4986122968652752736::1760281072::1760282523::1::::<><><>0<>0<>cf4e49d0ae19e864703f94039ee13a7b<>res://.godot/imported/driverPov2.png-3ef1c55763e70e574ec9ba0e6ef6d8bb.s3tc.ctex::
+driverPov.png::CompressedTexture2D::3598130865370805140::1760281072::1760282523::1::::<><><>0<>0<>84f355dddd80bf933caeec44faa9e7f0<>res://.godot/imported/driverPov.png-715250716312512c1cb26f5e62d9258b.s3tc.ctex::
+grandma.png::CompressedTexture2D::8581800273034306695::1760281072::1760282523::1::::<><><>0<>0<>771b6718d28c3deb3443b4f99da37d27<>res://.godot/imported/grandma.png-d1e84b889a3152b2eb83d855781ff732.s3tc.ctex::
+kuceng.webp::CompressedTexture2D::4827809831822057899::1760281072::1760282523::1::::<><><>0<>0<>009bbe7226b0965e7d08282ffffcb43c<>res://.godot/imported/kuceng.webp-42ec20d5ced6cd0e743fb3bdd4ed8b96.s3tc.ctex::
+roadblock.png::CompressedTexture2D::1666776903072374420::1760281072::1760282523::1::::<><><>0<>0<>a8636d8d4692eb90f8bca83cab589f0e<>res://.godot/imported/roadblock.png-52573e34c092ffec51051293429c67c1.s3tc.ctex::
+road_1.png::CompressedTexture2D::5872602629946142899::1760281072::1760282523::1::::<><><>0<>0<>151f5bfb6fe777244ac28b83bc627149<>res://.godot/imported/road_1.png-c724ce6dc88d12a1e54848d5050559b7.s3tc.ctex::
+sandtexture.jpg::CompressedTexture2D::4617111885659688580::1760281072::1760282523::1::::<><><>0<>0<>05ade80276a201669535ec1492296973<>res://.godot/imported/sandtexture.jpg-722e0c8c4feacbc003cab3ff083ba73e.s3tc.ctex::
+truk.webp::CompressedTexture2D::2574960926447501004::1760281072::1760282523::1::::<><><>0<>0<>82d264f4b743b0944bdda3abe08f3dac<>res://.godot/imported/truk.webp-ab69c0be90dd6829b8363805ef7a98e9.s3tc.ctex::
+::res://docs/::1760282523
+terain conveyor demo.png::CompressedTexture2D::8007800403052982314::1760281072::1760282523::1::::<><><>0<>0<>26ead3f618e81b2d718eb03aea9cf6d9<>res://.godot/imported/terain conveyor demo.png-e9053b57d249258adc34eef5bf481fa5.ctex::
+::res://lane_choice/::1760281072
+2lane.tscn::PackedScene::9167129328864978449::1760281072::0::1::::<><><>0<>0<><>::uid://cpwy534gxc8x8::::res://asset/road_1.png<>uid://b61tfm4o0xdqq::::res://asset/sandtexture.jpg
+::res://Sound/::1760284382
+cat-meow.wav::AudioStreamWAV::7056229189349659309::1760282690::1760282691::1::::<><><>0<>0<>1bc03fec027af3b42f356a911c01c574<>res://.godot/imported/cat-meow.wav-fc6b4e3b89725266bc0ffd39ed8737b5.sample::
+gear shift.wav::AudioStreamWAV::3655702102566864479::1760282690::1760282690::1::::<><><>0<>0<>5c79d338b323c20b6b4e027077950420<>res://.godot/imported/gear shift.wav-8ffed4cf6eaa62e9631d77f13a7caba4.sample::
+grandma.wav::AudioStreamWAV::6704646178008915196::1760284382::1760284389::1::::<><><>0<>0<>6206f4874117c4d1dbcb9c845c313660<>res://.godot/imported/grandma.wav-613b67075743fe3a73dd455daf0fd8d4.sample::
+tires_squal_loop.wav::AudioStreamWAV::8106363239971968378::1760282690::1760282691::1::::<><><>0<>0<>c94c077ffc6ef1ca16cf80918d0bf6db<>res://.godot/imported/tires_squal_loop.wav-407bfa7c9130c34b4f0d146ac144c20a.sample::
+truck.wav::AudioStreamWAV::7771843512313766782::1760282690::1760282691::1::::<><><>0<>0<>696bb07fdee3c8cd9ee0dda9e5010662<>res://.godot/imported/truck.wav-61f696a3ce5ecee41ad1f9f9a1a28d95.sample::
+::res://terrain_objects/::1760283893
+grandma.gd::GDScript::6411125091731865115::1760281072::0::1::::<>Node3D<><>0<>0<><>::
+grandma.tscn::PackedScene::5772980958910050028::1760281072::0::1::::<><><>0<>0<><>::uid://dujc85frt3dlv::::res://asset/grandma.png<>uid://cxluj8narbpw2::::res://terrain_objects/grandma.gd
+kuceng.gd::GDScript::6598750184210005797::1760283120::0::1::::<>Node3D<><>0<>0<><>::
+kuceng.tscn::PackedScene::5626805898237405597::1760283893::0::1::::<><><>0<>0<><>::uid://c1aqpl4tq73tp::::res://terrain_objects/kuceng.gd<>uid://ca1vk75u7i4st::::res://asset/kuceng.webp<>uid://c7sdcf1n1egyf::::res://Sound/cat-meow.wav
+roadblock.gd::GDScript::5657413554000754763::1760281072::0::1::::<>Node3D<><>0<>0<><>::
+roadblock.tscn::PackedScene::4548626185336011155::1760281072::0::1::::<><><>0<>0<><>::uid://cmuq1lr4liin8::::res://terrain_objects/roadblock.gd<>uid://x0ntpk2xe3bs::::res://asset/roadblock.png
+truk.gd::GDScript::136756430121853810::1760283202::0::1::::<>Node3D<><>0<>0<><>::
+truk.tscn::PackedScene::6499810369362832299::1760283893::0::1::::<><><>0<>0<><>::uid://b7imglqsyd7g::::res://terrain_objects/truk.gd<>uid://bcxlh3f3fmupo::::res://asset/truk.webp<>uid://diy0elaggm5hy::::res://Sound/truck.wav
+::res://terrain_roads/::1760281072
+4lane.tscn::PackedScene::1849662770885864421::1760281072::0::1::::<><><>0<>0<><>::uid://ccx1n1isd2ut1::::res://asset/4laneroad.jpg<>uid://b61tfm4o0xdqq::::res://asset/sandtexture.jpg
