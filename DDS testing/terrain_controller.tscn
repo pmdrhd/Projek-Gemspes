@@ -1,6 +1,13 @@
-[gd_scene load_steps=2 format=3 uid="uid://odgtnpypykcy"]
+[gd_scene load_steps=7 format=3 uid="uid://odgtnpypykcy"]
 
 [ext_resource type="Script" uid="uid://dsfgvso7he55e" path="res://terrain_controller.gd" id="1_ak1j6"]
+[ext_resource type="PackedScene" uid="uid://1l8w78xdj6gf" path="res://terrain_roads/4lane.tscn" id="2_wdmwd"]
+[ext_resource type="PackedScene" uid="uid://cmfww20ic1dkn" path="res://terrain_objects/kuceng.tscn" id="3_kf7q4"]
+[ext_resource type="PackedScene" uid="uid://cyus6r1w5g64f" path="res://terrain_objects/truk.tscn" id="4_kkc12"]
+[ext_resource type="PackedScene" uid="uid://coiqfg2s3bmdo" path="res://terrain_objects/grandma.tscn" id="5_v0njy"]
+[ext_resource type="PackedScene" uid="uid://b52nhdjer7qpf" path="res://terrain_objects/roadblock.tscn" id="6_dqcip"]
 
 [node name="TerrainController" type="Node3D"]
 script = ExtResource("1_ak1j6")
+TerrainBlocks = Array[PackedScene]([ExtResource("2_wdmwd")])
+TerrainObjects = Array[PackedScene]([ExtResource("3_kf7q4"), ExtResource("4_kkc12"), ExtResource("5_v0njy"), ExtResource("6_dqcip")])

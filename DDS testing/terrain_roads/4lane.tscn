@@ -1,0 +1,32 @@
+[gd_scene load_steps=7 format=3 uid="uid://1l8w78xdj6gf"]
+
+[ext_resource type="Texture2D" uid="uid://ccx1n1isd2ut1" path="res://asset/4laneroad.jpg" id="1_f8m0p"]
+[ext_resource type="Texture2D" uid="uid://b61tfm4o0xdqq" path="res://asset/sandtexture.jpg" id="2_no5jb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cb1d3"]
+albedo_texture = ExtResource("1_f8m0p")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ax2tu"]
+material = SubResource("StandardMaterial3D_cb1d3")
+size = Vector2(16, 12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qeg5n"]
+albedo_texture = ExtResource("2_no5jb")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_no5jb"]
+material = SubResource("StandardMaterial3D_qeg5n")
+size = Vector2(100, 16)
+
+[node name="4Lane" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 0, -8)
+mesh = SubResource("PlaneMesh_ax2tu")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D"]
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, -8)
+mesh = SubResource("PlaneMesh_no5jb")
